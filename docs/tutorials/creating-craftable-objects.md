@@ -352,10 +352,12 @@ You can copy/paste the code, make some modifications, then run Sapiens and creat
 Either you made a change, or I made a typo, either way this is a valuable lesson to learn as you will constantly have to fix annoying bugs.
 
 Fixing bugs is best done by checking the logs. There are two log locations:
-- The main Sapiens logs, check these logs if your game crashes before being able to create a world. These can be found at `AppData/roaming/sapiens/` or for Proton users: `/SteamLibrary/steamapps/compatdata/1060230/pfx/drive_c/users/steamuser/AppData/Roaming/majicjungle/sapiens`
+- The main Sapiens logs, check these logs if your game crashes before being able to create a world. These can be found at `AppData/Roaming/majicjungle/sapiens/` or for Proton users: `[steamlibrary]/steamapps/compatdata/1060230/pfx/drive_c/users/steamuser/AppData/Roaming/majicjungle/sapiens`
 - The world logs, check these logs if your game crashes after hitting `create world`. Even if your game does not crash, these logs can still contain useful errors. 
-  - On Window, these can be found at `AppData/roaming/sapiens/players/playerID/worlds/worldID/logs`
-  - Proton: `/mnt/LinuxHDD/SteamLibrary/steamapps/compatdata/1060230/pfx/drive_c/users/steamuser/AppData/Roaming/majicjungle/sapiens/players/playerID/worlds/worldID/logs`
+  - On Windows, these can be found at `AppData/Roaming/majicjungle/sapiens/players/playerID/worlds/worldID/logs`
+  - Proton: `[steamlibrary]/steamapps/compatdata/1060230/pfx/drive_c/users/steamuser/AppData/Roaming/majicjungle/sapiens/players/playerID/worlds/worldID/logs`
   - Mac: `~/Library/Application\ Support/majicjungle/sapiens/players/playerID/worlds/worldID/logs/`
+
+Flatpak or Snap Steam, or a library on another drive? [This converter](https://steamvaults.org/tools/proton-path-converter#path=%25APPDATA%25%5Cmajicjungle%5Csapiens&app=1060230&steam=flatpak) shows where the `sapiens` folder is.
 
 Ask for help in the [Discord](https://discord.gg/WnN8hj2Fyg) if you're stuck. Have fun!
